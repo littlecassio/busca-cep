@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta de CEP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Consulta de CEP</h1>
+    <p class="subtitulo">Digite o CEP para buscar o endereço</p>
+
+    <div class="campo-busca">
+      <input
+        type="text"
+        id="inputCep"
+        placeholder="Ex: 01310-100"
+        maxlength="9"
+      >
+      <button id="btnBuscar" onclick="buscarCep()">Buscar</button>
+    </div>
+
+    <div id="mensagemErro" class="mensagem-erro oculto"></div>
+
+    <div id="resultado" class="resultado oculto">
+      <h2>Endereço encontrado</h2>
+      <table>
+        <tr>
+          <td class="rotulo">CEP</td>
+          <td id="resCep"></td>
+        </tr>
+        <tr>
+          <td class="rotulo">Logradouro</td>
+          <td id="resLogradouro"></td>
+        </tr>
+        <tr>
+          <td class="rotulo">Complemento</td>
+          <td id="resComplemento"></td>
+        </tr>
+        <tr>
+          <td class="rotulo">Bairro</td>
+          <td id="resBairro"></td>
+        </tr>
+        <tr>
+          <td class="rotulo">Cidade</td>
+          <td id="resLocalidade"></td>
+        </tr>
+        <tr>
+          <td class="rotulo">Estado</td>
+          <td id="resUf"></td>
+        </tr>
+        <tr>
+          <td class="rotulo">DDD</td>
+          <td id="resDdd"></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
